@@ -133,6 +133,7 @@ export type MimeType =
   | 'application/dash-patch+xml'
   | 'application/dashdelta'
   | 'application/davmount+xml'
+  | 'application/dc+sd-jwt'
   | 'application/dca-rft'
   | 'application/DCD'
   | 'application/dec-dx'
